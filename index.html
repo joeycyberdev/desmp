@@ -1,0 +1,608 @@
+<!doctype html>
+
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="#213e31" name="theme-color" />
+    <title>DeSMP | Speel Survival, Lifesteal en events in Minecraft</title>
+    <meta
+      content="Ontdek Survival, Lifesteal en events op de Nederlandse Minecraft-server DeSMP. Speel gratis mee op Java en Bedrock via play.desmp.nl."
+      name="description"
+    />
+    <link href="assets/game-block.svg" rel="icon" type="image/svg+xml" />
+    <link
+      as="font"
+      crossorigin=""
+      href="assets/game-type.woff2"
+      rel="preload"
+      type="font/woff2"
+    />
+    <link href="assets/site.css" rel="stylesheet" />
+    <script defer="" src="assets/site.js"></script>
+    <link href="assets/play.css" rel="stylesheet" />
+    <script defer="" src="assets/cast.js"></script>
+    <script defer="" src="assets/mode-stage.js"></script>
+    <script defer="" src="assets/world-dialogue.js"></script>
+    <link href="assets/play-sections.css" rel="stylesheet" />
+    <link href="assets/spawnboek.css" rel="stylesheet" />
+  </head>
+  <body class="game-site">
+    <a class="skip" href="#inhoud">Naar de inhoud</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a aria-label="DeSMP, startpagina" class="brand" href="index.html">
+          <img class="nav-wordmark" src="assets/game-logo.svg" alt="" width="927" height="309" />
+        </a>
+        <nav aria-label="Hoofdnavigatie" id="navigatie">
+          <a class="current" data-section="bestemmingen" href="#bestemmingen"
+            >Werelden</a
+          ><a class="" data-section="spelgids" href="#spelgids">Spelgids</a
+          ><a class="" data-section="community" href="#community">Community</a
+          ><a class="" href="https://store.desmp.nl/"
+            >Winkel<svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="M6 18 18 6M7 6h11v11"></path></svg
+          ></a>
+        </nav>
+        <div class="header-actions">
+          <a
+            aria-label="DeSMP op Discord"
+            class="discord-icon"
+            href="https://discord.gg/UDFw6X7QEn"
+            ><svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path
+                d="M19.8 5.1a18 18 0 0 0-4.5-1.4l-.6 1.2a15 15 0 0 0-5.4 0l-.6-1.2a18 18 0 0 0-4.5 1.4C1.4 9.4.7 13.6 1.1 17.7a18 18 0 0 0 5.5 2.8l1.2-1.9-1.8-.9.4-.3a13.5 13.5 0 0 0 11.2 0l.4.3-1.8.9 1.2 1.9a18 18 0 0 0 5.5-2.8c.4-4.5-.7-8.6-3.1-12.6ZM8.5 15.4c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Zm7 0c-1.1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Z"
+                fill="currentColor"
+                stroke="none"
+              ></path></svg></a
+          ><a class="btn btn-green nav-play" href="#spelgids"
+            ><svg
+              aria-hidden="true"
+              class="icon pixel-play"
+              viewbox="0 0 16 16"
+            >
+              <path
+                d="M3 1h2v2h3v2h3v2h3v2h-3v2H8v2H5v2H3z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            Speel mee</a
+          ><button
+            aria-controls="navigatie"
+            aria-expanded="false"
+            aria-label="Menu openen"
+            class="menu-toggle"
+            hidden=""
+          >
+            <svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="M3 7h18M3 12h18M3 17h18"></path></svg
+            ><svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="m5 5 14 14M19 5 5 19"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="inhoud">
+      <section
+        aria-labelledby="welcome"
+        class="play-hero play-hero-home"
+        data-world-active="survival"
+        id="atlas"
+      >
+        <div aria-hidden="true" class="scene-environment">
+          <picture>
+            <source media="(max-width: 680px) and (orientation: portrait)" srcset="assets/spawnweide.webp" />
+            <source media="(max-width: 680px)" srcset="assets/scene-survival-mobile.webp" />
+            <img alt="" data-active="true" data-scene="survival" fetchpriority="high"
+              decoding="async" width="1920" height="700" src="assets/scene-survival.webp" />
+          </picture>
+          <picture>
+            <source media="(max-width: 680px) and (orientation: portrait)" srcset="assets/spawnweide.webp" />
+            <source media="(max-width: 680px)" srcset="assets/scene-terrain-mobile.webp" />
+            <img alt="" class="clean-world" loading="lazy"
+              decoding="async" width="1970" height="716" src="assets/scene-terrain.webp" />
+          </picture>
+        </div>
+        <div aria-hidden="true" class="scene-shade"></div>
+        <div
+          aria-label="De mijnwerker, verkenner en vos in Survival"
+          class="cast-stage"
+          role="group"
+        >
+          <canvas aria-hidden="true" id="hero-cast"></canvas>
+          <div class="cast-targets"></div>
+        </div>
+        <div aria-hidden="true" class="scene-dialogue" hidden=""></div>
+        <div class="wrap scene-layout">
+          <div class="play-welcome">
+            <div class="hero-signature">
+              <div class="server-identity">
+                <span aria-hidden="true" class="nl-flag"></span>Nederlandse Minecraft-server
+              </div>
+              <h1 id="welcome">
+                <img alt="DeSMP" height="309" src="assets/game-logo.svg" width="927" />
+              </h1>
+            </div>
+            <div class="mode-brief">
+              <p>
+                Claim je plek aan de rivier en bouw een dorp met je vrienden. Je
+                oogst verkoop je op de marktplaats.
+              </p>
+              <a class="world-more" href="survival.html"
+                >Ontdek Survival
+                <svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6"></path></svg
+              ></a>
+            </div>
+            <div class="hero-actions">
+              <a class="btn game-start hero-play" href="#spelgids"
+                ><svg
+                  aria-hidden="true"
+                  class="icon pixel-play"
+                  viewbox="0 0 16 16"
+                >
+                  <path
+                    d="M3 1h2v2h3v2h3v2h3v2h-3v2H8v2H5v2H3z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+                Speel gratis mee</a
+              ><button
+                aria-label="Kopieer serveradres play.desmp.nl"
+                class="btn btn-copy"
+                data-copy="play.desmp.nl"
+                type="button"
+              >
+                <span>play.desmp.nl</span
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="13" rx="2" width="12" x="8" y="8"></rect>
+                  <path
+                    d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <div class="game-versions">
+              <span
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="13" rx="2" width="19" x="2.5" y="4"></rect>
+                  <path d="M8 21h8m-4-4v4"></path>
+                </svg>
+                Java 1.21+</span
+              ><span
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="20" rx="2.5" width="12" x="6" y="2"></rect>
+                  <path d="M11 18h2"></path>
+                </svg>
+                Bedrock</span
+              ><span class="player-count" hidden=""></span>
+            </div>
+          </div>
+          <div class="scene-dock">
+            <a class="hero-scroll" href="#lifesteal" aria-label="Scroll naar Lifesteal en Events">
+              <span>Scroll verder</span>
+              <svg aria-hidden="true" width="18" height="14" viewBox="0 0 18 14" fill="currentColor"><path d="M1 1h4v3h3v3h2V4h3V1h4v4h-3v3h-3v3H7V8H4V5H1z"/></svg>
+            </a>
+            <span class="cast-hint"
+              ><svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path d="m5 3 5.5 16 2.5-6 6-3z"></path>
+              </svg>
+              <span class="mouse-hint">Klik</span
+              ><span class="touch-hint">Tik</span> op een personage</span
+            >
+          </div>
+        </div>
+      </section>
+      <div id="bestemmingen">
+      <section id="lifesteal" class="play-hero world-feature feature-lifesteal" data-world-active="lifesteal" aria-labelledby="lifesteal-title">
+        <div aria-hidden="true" class="scene-environment">
+          <picture>
+            <source media="(max-width: 680px)" srcset="assets/maanarena-mobiel.webp" />
+            <img alt="" data-active="true" data-scene="lifesteal" data-clean-scene="lifesteal"
+              decoding="async" width="2000" height="667" src="assets/maanarena.webp" loading="lazy" />
+          </picture>
+        </div>
+        <div aria-hidden="true" class="scene-shade"></div>
+        <div class="mode-stage" data-stage="lifesteal" role="group" aria-label="Twee spelers duelleren met zwaarden in de kasteelarena">
+          <canvas class="mode-canvas" aria-hidden="true"></canvas>
+          <div class="mode-labels"></div>
+        </div>
+        <img class="mode-stage arena-poster" alt="" src="assets/maanarena-duel.webp" width="1048" height="615" decoding="async" />
+        <div class="scene-dialogue" aria-hidden="true" hidden></div>
+        <div class="wrap feature-layout">
+          <div class="feature-copy">
+            <div class="feature-type"><img src="assets/section-heart.png" alt="" width="28" height="28" />PvP &amp; harten</div>
+            <h2 id="lifesteal-title">Lifesteal</h2>
+            <p>Je begint met tien harten. Win je een gevecht, dan krijg je er één van je tegenstander bij. In de kasteelspawn ben je veilig.</p>
+            <div class="feature-links">
+              <a class="feature-guide" href="lifesteal.html">Zo werkt Lifesteal <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1h2v2h2v2h2v2h2v2h-2v2h-2v2h-2v2H8v-3h2V9H0V7h10V5H8z"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="events" class="play-hero world-feature feature-events" data-world-active="events" aria-labelledby="events-title">
+        <div aria-hidden="true" class="scene-environment">
+          <picture>
+            <source media="(max-width: 680px)" srcset="assets/scene-events-mobile.webp" />
+            <img alt="" data-active="true" data-scene="events" loading="lazy"
+              decoding="async" width="1920" height="700" src="assets/scene-events.webp" />
+          </picture>
+          <picture>
+            <source media="(max-width: 680px)" srcset="assets/terrain-events-mobile.webp" />
+            <img alt="" data-clean-scene="events" loading="lazy"
+              decoding="async" width="1536" height="512" src="assets/terrain-events.webp" />
+          </picture>
+        </div>
+        <div aria-hidden="true" class="scene-shade"></div>
+        <div class="mode-stage" data-stage="events" role="group" aria-label="Een speler springt over verdwijnende TNT-blokken">
+          <canvas class="mode-canvas" aria-hidden="true"></canvas>
+          <div class="mode-labels"></div>
+        </div>
+        <div class="scene-dialogue" aria-hidden="true" hidden></div>
+        <div class="wrap feature-layout">
+          <div class="feature-copy">
+            <div class="feature-type"><img src="assets/section-rocket.png" alt="" width="28" height="28" />Minigames</div>
+            <h2 id="events-title">Events</h2>
+            <p>Bij TNT Run verdwijnt de vloer achter je. Spring van blok naar blok en probeer als laatste over te blijven. Liever Spleef of Sumo? Die speel je hier ook.</p>
+            <div class="feature-links">
+              <a class="feature-guide" href="events.html">Ontdek de minigames <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1h2v2h2v2h2v2h2v2h-2v2h-2v2h-2v2H8v-3h2V9H0V7h10V5H8z"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      </div>
+      <section class="guide spawnboek" id="spelgids" aria-labelledby="boek-titel">
+        <div class="book-cover">
+          <div class="book-spread">
+          <div class="book-left">
+            <h2 id="boek-titel">Spawnboek</h2>
+            <p>
+              Met Java en Bedrock speel je samen op DeSMP. Kies je editie om te zien hoe je de server toevoegt.
+            </p>
+            <figure class="book-map" aria-hidden="true">
+              <img src="assets/atlas-740.webp" alt="" width="740" height="493" loading="lazy" decoding="async" />
+            </figure>
+          </div>
+          <div class="book-right">
+            <div aria-label="Minecraft-editie" class="edition-nav">
+              <a href="#java" id="tab-java"
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="13" rx="2" width="19" x="2.5" y="4"></rect>
+                  <path d="M8 21h8m-4-4v4"></path>
+                </svg>
+                Java</a
+              ><a href="#bedrock" id="tab-bedrock"
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="20" rx="2.5" width="12" x="6" y="2"></rect>
+                  <path d="M11 18h2"></path>
+                </svg>
+                Bedrock</a
+              ><a href="#console" id="tab-console"
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <path
+                    d="M8 6h8c3 0 4 2 5 8.5.7 4.3-1.6 5.5-4.1 2.9L14.6 15H9.4l-2.3 2.4C4.6 20 2.3 18.8 3 14.5 4 8 5 6 8 6Z"
+                  ></path>
+                  <path d="M7 11h4m-2-2v4"></path>
+                  <circle
+                    cx="16"
+                    cy="10"
+                    fill="currentColor"
+                    r=".85"
+                    stroke="none"
+                  ></circle>
+                  <circle
+                    cx="18"
+                    cy="12"
+                    fill="currentColor"
+                    r=".85"
+                    stroke="none"
+                  ></circle>
+                </svg>
+                Console</a
+              >
+            </div>
+            <section class="edition-panel" id="java">
+              <h3>Java Edition <small>1.21+</small></h3>
+              <ol>
+                <li>
+                  Start Minecraft Java 1.21 of hoger en kies
+                  <strong>Multiplayer</strong>.
+                </li>
+                <li>
+                  Kies <strong>Server toevoegen</strong> en vul het adres
+                  hieronder in.
+                </li>
+                <li>Maak verbinding en accepteer het resourcepack.</li>
+              </ol>
+              <div class="book-address"><span class="book-field">Serveradres</span><button
+                aria-label="Kopieer serveradres play.desmp.nl"
+                class="btn btn-copy"
+                data-copy="play.desmp.nl"
+                type="button"
+              >
+                <span>play.desmp.nl</span
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="13" rx="2" width="12" x="8" y="8"></rect>
+                  <path
+                    d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                  ></path>
+                </svg>
+              </button></div>
+            </section>
+            <section class="edition-panel" id="bedrock">
+              <h3>Bedrock Edition</h3>
+              <ol>
+                <li>Open Minecraft op je telefoon, tablet of Windows-pc.</li>
+                <li>
+                  Ga naar <strong>Spelen → Servers → Server toevoegen</strong>.
+                </li>
+                <li>
+                  Vul <strong>play.desmp.nl</strong> in met poort
+                  <strong>19132</strong>. Sla op en speel mee.
+                </li>
+              </ol>
+              <div class="address-row">
+                <div class="book-address"><span class="book-field">Serveradres</span><button
+                  aria-label="Kopieer serveradres play.desmp.nl"
+                  class="btn btn-copy"
+                  data-copy="play.desmp.nl"
+                  type="button"
+                >
+                  <span>play.desmp.nl</span
+                  ><svg
+                    aria-hidden="true"
+                    class="icon"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                  >
+                    <rect height="13" rx="2" width="12" x="8" y="8"></rect>
+                    <path
+                      d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                    ></path>
+                  </svg></button></div>
+                <div class="book-address"><span class="book-field">Poort</span><button
+                  aria-label="Kopieer Bedrock-poort 19132"
+                  class="btn btn-copy"
+                  data-copy="19132"
+                  type="button"
+                >
+                  <span>19132</span
+                  ><svg
+                    aria-hidden="true"
+                    class="icon"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.7"
+                    viewbox="0 0 24 24"
+                  >
+                    <rect height="13" rx="2" width="12" x="8" y="8"></rect>
+                    <path
+                      d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                    ></path>
+                  </svg>
+                </button></div>
+              </div>
+            </section>
+            <section class="edition-panel" id="console">
+              <h3>PlayStation, Xbox en Switch</h3>
+              <p>
+                Op deze consoles kun je DeSMP niet toevoegen via de standaard serverlijst. Vraag het supportteam in Discord welke mogelijkheden je hebt.
+              </p>
+              <a class="btn btn-green" href="https://discord.gg/UDFw6X7QEn"
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <path
+                    d="M19.8 5.1a18 18 0 0 0-4.5-1.4l-.6 1.2a15 15 0 0 0-5.4 0l-.6-1.2a18 18 0 0 0-4.5 1.4C1.4 9.4.7 13.6 1.1 17.7a18 18 0 0 0 5.5 2.8l1.2-1.9-1.8-.9.4-.3a13.5 13.5 0 0 0 11.2 0l.4.3-1.8.9 1.2 1.9a18 18 0 0 0 5.5-2.8c.4-4.5-.7-8.6-3.1-12.6ZM8.5 15.4c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Zm7 0c-1.1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Z"
+                    fill="currentColor"
+                    stroke="none"
+                  ></path>
+                </svg>
+                Vraag het in Discord</a
+              >
+            </section>
+          </div>
+          </div>
+        </div>
+      </section>
+      <section class="campfire" id="community" aria-labelledby="campfire-title">
+        <div class="campfire-art">
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/kampvuur-mobiel.webp" />
+            <img alt="Minecraft-spelers rond een kampvuur bij de molen. Naast de bank slaapt een vos."
+              src="assets/kampvuur.webp" width="1920" height="640" loading="lazy" decoding="async" />
+          </picture>
+          <div class="campfire-embers" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="wrap campfire-layout">
+          <div class="campfire-invite">
+            <h2 id="campfire-title">Schuif aan bij het <span>kampvuur.</span></h2>
+            <p>Zoek een bouwmaatje, daag je clan uit voor een duel of kijk wie er meedoet aan het volgende event.</p>
+            <a class="btn campfire-discord" href="https://discord.gg/UDFw6X7QEn"
+              ><svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path
+                  d="M19.8 5.1a18 18 0 0 0-4.5-1.4l-.6 1.2a15 15 0 0 0-5.4 0l-.6-1.2a18 18 0 0 0-4.5 1.4C1.4 9.4.7 13.6 1.1 17.7a18 18 0 0 0 5.5 2.8l1.2-1.9-1.8-.9.4-.3a13.5 13.5 0 0 0 11.2 0l.4.3-1.8.9 1.2 1.9a18 18 0 0 0 5.5-2.8c.4-4.5-.7-8.6-3.1-12.6ZM8.5 15.4c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Zm7 0c-1.1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Z"
+                  fill="currentColor"
+                  stroke="none"
+                ></path>
+              </svg>
+              Discord</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer game-footer">
+      <div class="wrap footer-row">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            class="inventory-sprite"
+            height="32"
+            src="assets/section-grass.png"
+            width="32"
+          /><span>DeSMP</span></a
+        ><span>Onafhankelijke Minecraft-server.</span>
+        <nav aria-label="Over DeSMP">
+          <a href="https://desmp.nl/regels">Serverregels</a
+          ><a href="https://desmp.nl/vote">Vote</a
+          ><a href="https://desmp.nl/updates">Updates</a
+          ><a href="https://discord.gg/UDFw6X7QEn"
+            >Discord
+            <svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="M6 18 18 6M7 6h11v11"></path></svg
+          ></a>
+        </nav>
+      </div>
+    </footer>
+    <div aria-live="polite" class="toast" role="status"></div>
+  </body>
+</html>

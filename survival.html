@@ -1,0 +1,441 @@
+<!doctype html>
+
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="#213e31" name="theme-color" />
+    <title>Survival | DeSMP Wereldatlas</title>
+    <meta
+      content="Claim een stuk land, bouw je base en verkoop je oogst op de marktplaats."
+      name="description"
+    />
+    <link href="assets/game-block.svg" rel="icon" type="image/svg+xml" />
+    <link
+      as="font"
+      crossorigin=""
+      href="assets/game-type.woff2"
+      rel="preload"
+      type="font/woff2"
+    />
+    <link href="assets/site.css" rel="stylesheet" />
+    <script defer="" src="assets/site.js"></script>
+    <link href="assets/play.css" rel="stylesheet" />
+    <link href="assets/play-sections.css" rel="stylesheet" />
+    <script defer="" src="assets/cast.js"></script>
+    <script defer="" src="assets/world-dialogue.js"></script>
+  </head>
+  <body class="game-site">
+    <a class="skip" href="#inhoud">Naar de inhoud</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a aria-label="DeSMP, startpagina" class="brand" href="index.html">
+          <img class="nav-wordmark" src="assets/game-logo.svg" alt="" width="927" height="309" />
+        </a>
+        <nav aria-label="Hoofdnavigatie" id="navigatie">
+          <a
+            class="current"
+            data-section="bestemmingen"
+            href="index.html#bestemmingen"
+            >Werelden</a
+          ><a class="" data-section="spelgids" href="index.html#spelgids"
+            >Spelgids</a
+          ><a class="" data-section="community" href="index.html#community"
+            >Community</a
+          ><a class="" href="https://store.desmp.nl/"
+            >Winkel<svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="M6 18 18 6M7 6h11v11"></path></svg
+          ></a>
+        </nav>
+        <div class="header-actions">
+          <a
+            aria-label="DeSMP op Discord"
+            class="discord-icon"
+            href="https://discord.gg/UDFw6X7QEn"
+            ><svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path
+                d="M19.8 5.1a18 18 0 0 0-4.5-1.4l-.6 1.2a15 15 0 0 0-5.4 0l-.6-1.2a18 18 0 0 0-4.5 1.4C1.4 9.4.7 13.6 1.1 17.7a18 18 0 0 0 5.5 2.8l1.2-1.9-1.8-.9.4-.3a13.5 13.5 0 0 0 11.2 0l.4.3-1.8.9 1.2 1.9a18 18 0 0 0 5.5-2.8c.4-4.5-.7-8.6-3.1-12.6ZM8.5 15.4c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Zm7 0c-1.1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2 1.9 1 1.9 2.2-.8 2.2-1.9 2.2Z"
+                fill="currentColor"
+                stroke="none"
+              ></path></svg></a
+          ><a class="btn btn-green nav-play" href="index.html#spelgids"
+            ><svg
+              aria-hidden="true"
+              class="icon pixel-play"
+              viewbox="0 0 16 16"
+            >
+              <path
+                d="M3 1h2v2h3v2h3v2h3v2h-3v2H8v2H5v2H3z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            Speel mee</a
+          ><button
+            aria-controls="navigatie"
+            aria-expanded="false"
+            aria-label="Menu openen"
+            class="menu-toggle"
+            hidden=""
+          >
+            <svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="M3 7h18M3 12h18M3 17h18"></path></svg
+            ><svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="m5 5 14 14M19 5 5 19"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="inhoud">
+      <section
+        aria-labelledby="welcome"
+        class="play-hero play-detail"
+        data-world-active="survival"
+        id="atlas"
+      >
+        <div aria-hidden="true" class="scene-environment">
+          <picture
+            ><source
+              media="(max-width: 680px)"
+              srcset="assets/scene-survival-mobile.webp" />
+            <img
+              alt=""
+              data-active="true"
+              data-scene="survival"
+              decoding="async"
+              fetchpriority="high"
+              height="700"
+              src="assets/scene-survival.webp"
+              width="1920" /></picture
+          ><picture
+            ><source
+              media="(max-width: 680px)"
+              srcset="assets/scene-terrain-mobile.webp" />
+            <img
+              alt=""
+              class="clean-world"
+              decoding="async"
+              fetchpriority="low"
+              height="716"
+              src="assets/scene-terrain.webp"
+              width="1970"
+          /></picture>
+        </div>
+        <div aria-hidden="true" class="scene-shade"></div>
+        <div
+          aria-label="De mijnwerker, verkenner en vos in Survival"
+          class="cast-stage"
+          role="group"
+        >
+          <canvas aria-hidden="true" id="hero-cast"></canvas>
+          <div class="cast-targets"></div>
+        </div>
+
+        <div aria-hidden="true" class="scene-dialogue" hidden=""></div>
+        <div class="wrap scene-layout">
+          <div class="play-welcome">
+            <a class="back" href="index.html#bestemmingen">← Alle werelden</a>
+            <div class="eyebrow">
+              <img
+                alt=""
+                class="inventory-sprite"
+                height="32"
+                src="assets/section-grass.png"
+                width="32"
+              />Bouwen &amp; handelen
+            </div>
+            <h1 id="welcome">Survival.</h1>
+            <p class="guide-hero-intro">
+              Zoek een plek aan het water of trek de heuvels in. In Survival
+              kies je zelf waar je woont, met wie je bouwt en wat je op de markt
+              brengt.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn game-start hero-play" href="index.html#spelgids"
+                ><svg
+                  aria-hidden="true"
+                  class="icon pixel-play"
+                  viewbox="0 0 16 16"
+                >
+                  <path
+                    d="M3 1h2v2h3v2h3v2h3v2h-3v2H8v2H5v2H3z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+                Speel gratis mee</a
+              ><button
+                aria-label="Kopieer serveradres play.desmp.nl"
+                class="btn btn-copy"
+                data-copy="play.desmp.nl"
+                type="button"
+              >
+                <span>play.desmp.nl</span
+                ><svg
+                  aria-hidden="true"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.7"
+                  viewbox="0 0 24 24"
+                >
+                  <rect height="13" rx="2" width="12" x="8" y="8"></rect>
+                  <path
+                    d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="scene-dock">
+            <span class="cast-hint"
+              ><svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path d="m5 3 5.5 16 2.5-6 6-3z"></path>
+              </svg>
+              <span class="mouse-hint">Klik</span
+              ><span class="touch-hint">Tik</span> op een personage</span
+            >
+            <span class="mode-replays"></span>
+            <button
+              aria-label="Scène pauzeren"
+              class="scene-pause"
+              hidden=""
+              title="Scène pauzeren"
+              type="button"
+            >
+              <svg aria-hidden="true" viewbox="0 0 16 16">
+                <path class="pause-icon" d="M3 2h4v12H3zm6 0h4v12H9z"></path>
+                <path
+                  class="resume-icon"
+                  d="M3 1h2v2h3v2h3v2h3v2h-3v2H8v2H5v2H3z"
+                ></path>
+              </svg>
+            </button>
+            <a class="atlas-opener" href="kaart.html"
+              ><svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewbox="0 0 24 24"
+              >
+                <path
+                  d="m2 5 7-2 6 3 7-2v15l-7 2-6-3-7 2zM9 3v15m6-12v15"
+                ></path>
+              </svg>
+              Wereldkaart
+              <svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6"></path></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="detail-content mode-guide mode-survival">
+        <div class="wrap detail-columns">
+          <div>
+            <h2>Je eerste dag in Survival</h2>
+            <div class="fact-list">
+              <section data-step="1">
+                <h3>Kies je bouwgrond</h3>
+                <p>
+                  Verken de wereld en claim het stuk grond waarop je wilt
+                  bouwen. Zo houd je je bouwwerken en de inhoud van je kisten
+                  veilig.
+                </p>
+              </section>
+              <section data-step="2">
+                <h3>Verkoop je vondsten</h3>
+                <p>
+                  Open het veilinghuis met /ah. Bekijk de prijzen van andere
+                  spelers of bied je eigen items aan.
+                </p>
+              </section>
+              <section data-step="3">
+                <h3>Zoek een clan</h3>
+                <p>
+                  Bouw samen met vrienden en kies een eigen clantag. In de
+                  Nederlandse chat kun je ook op zoek naar nieuwe buren.
+                </p>
+              </section>
+            </div>
+            <a class="btn btn-green" href="index.html#spelgids"
+              ><svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path
+                  d="M8 6h8c3 0 4 2 5 8.5.7 4.3-1.6 5.5-4.1 2.9L14.6 15H9.4l-2.3 2.4C4.6 20 2.3 18.8 3 14.5 4 8 5 6 8 6Z"
+                ></path>
+                <path d="M7 11h4m-2-2v4"></path>
+                <circle
+                  cx="16"
+                  cy="10"
+                  fill="currentColor"
+                  r=".85"
+                  stroke="none"
+                ></circle>
+                <circle
+                  cx="18"
+                  cy="12"
+                  fill="currentColor"
+                  r=".85"
+                  stroke="none"
+                ></circle>
+              </svg>
+              Speel mee</a
+            >
+          </div>
+          <aside>
+            <figure>
+              <img
+                alt="Avondlicht in de survivalwereld van DeSMP."
+                height="585"
+                src="assets/survival-world.webp"
+                width="1040"
+              />
+              <figcaption>
+                Avondlicht in de survivalwereld van DeSMP.
+              </figcaption>
+            </figure>
+            <h3>Verder verkennen</h3>
+            <a href="lifesteal.html"
+              ><img
+                alt=""
+                class="inventory-sprite"
+                height="32"
+                src="assets/section-heart.png"
+                width="32" />
+              Lifesteal
+              <svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a
+            ><a href="events.html"
+              ><img
+                alt=""
+                class="inventory-sprite"
+                height="32"
+                src="assets/section-rocket.png"
+                width="32" />
+              Events
+              <svg
+                aria-hidden="true"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                viewbox="0 0 24 24"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6"></path></svg
+            ></a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer game-footer">
+      <div class="wrap footer-row">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            class="inventory-sprite"
+            height="32"
+            src="assets/section-grass.png"
+            width="32"
+          /><span>DeSMP</span></a
+        ><span>Onafhankelijke Minecraft-server.</span>
+        <nav aria-label="Over DeSMP">
+          <a href="https://desmp.nl/regels">Serverregels</a
+          ><a href="https://desmp.nl/vote">Vote</a
+          ><a href="https://desmp.nl/updates">Updates</a
+          ><a href="https://discord.gg/UDFw6X7QEn"
+            >Discord
+            <svg
+              aria-hidden="true"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.7"
+              viewbox="0 0 24 24"
+            >
+              <path d="M6 18 18 6M7 6h11v11"></path></svg
+          ></a>
+        </nav>
+      </div>
+    </footer>
+    <div aria-live="polite" class="toast" role="status"></div>
+  </body>
+</html>
